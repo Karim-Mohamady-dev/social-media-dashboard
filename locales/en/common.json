@@ -1,1 +1,340 @@
-{"accounts":{"engagement":"Engagement","followers":"Followers","growth":"this week","subtitle":"Followers, growth and engagement per platform","title":"Accounts","total":"Total followers"},"actions":{"reset":"Reset demo data","cancel":"Cancel"},"app":{"name":"Postwise","tagline":"Social Media Dashboard"},"chart":{"comments":"Comments","likes":"Likes","range30":"30 days","range7":"7 days","shares":"Shares","subtitle":"Likes, comments and shares, aggregated from the daily demo data","title":"Engagement","total":"Total engagement"},"composer":{"added":"Added to the scheduled queue.","chars":"characters","dateLabel":"Date","emptyText":"Write something to schedule a post.","limit":"limit","noPlatform":"Pick at least one platform.","overLimit":"Over the limit for the selected platform.","platforms":"Platforms","submit":"Schedule post","subtitle":"Write once, schedule everywhere","textLabel":"Post text","textPlaceholder":"What do you want to share today?","timeLabel":"Time","title":"Compose a post","update":"Save changes"},"days":{"fri":"Fri","mon":"Mon","sat":"Sat","sun":"Sun","thu":"Thu","tue":"Tue","wed":"Wed"},"footer":{"demo":"Demo data — all accounts, posts, mentions and figures are fictional sample data.","madeWith":"Built with React, TypeScript, Vite and Tailwind CSS."},"header":{"greeting":"Good afternoon","subtitle":"21 – 27 November 2026","title":"Social Media Dashboard"},"heatmap":{"avgEngagement":"avg engagement","high":"High","low":"Low","medium":"Medium","pick":"Click any cell to see its best-time detail.","subtitle":"When your audience engages most, by day and time","title":"Best time to post"},"mentions":{"all":"All","filterBy":"Filter","replied":"Replied","repliedLabel":"Replied","replyButton":"Send reply","replyPlaceholder":"Write a reply…","subtitle":"Comments and mentions waiting for you","title":"Mentions & inbox","unreplied":"Unreplied","yourReply":"Your reply"},"platforms":{"instagram":"Instagram","linkedin":"LinkedIn","tiktok":"TikTok","x":"X (Twitter)"},"queue":{"delete":"Delete","edit":"Edit","empty":"Nothing scheduled — compose a post to add one.","publishNow":"Publish now","published":"Published","publishedEmpty":"Nothing published yet — use Publish now on a scheduled post.","scheduled":"Scheduled","statusPublished":"Published","statusScheduled":"Scheduled","subtitle":"Publish, edit or delete scheduled posts","title":"Scheduled posts"},"stats":{"avgEngagement":"Avg engagement","avgEngagementSub":"Across all four platforms","followers":"Total followers","followersSub":"Across all four platforms","published":"Published this week","publishedSub":"Posts gone live","scheduled":"Scheduled","scheduledSub":"Posts waiting to go out"}}
+{
+  "nav": {
+    "links": [
+      "Calendar",
+      "Inbox",
+      "Pricing"
+    ],
+    "cta": "Try Orbit",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "Switch to Arabic"
+  },
+  "hero": {
+    "eyebrow": "Social scheduling",
+    "title": "Four channels, one queue, no surprises.",
+    "subtitle": "Orbit schedules posts for Instagram, TikTok, LinkedIn and X from one calendar, drafts the Arabic and English versions together, and shows the comment that needs an answer today.",
+    "cta": "Start free",
+    "secondary": "See the calendar",
+    "note": "Free for one brand and three channels.",
+    "panel": {
+      "title": "This week · 14 posts",
+      "chartTitle": "Reach per day",
+      "colName": "Post",
+      "colOwner": "Channel",
+      "colStatus": "Status",
+      "colValue": "Time",
+      "kpis": [
+        {
+          "label": "Scheduled",
+          "value": "14",
+          "delta": "+3"
+        },
+        {
+          "label": "Published",
+          "value": "9",
+          "delta": ""
+        },
+        {
+          "label": "Reach",
+          "value": "48k",
+          "delta": "+12%"
+        },
+        {
+          "label": "To answer",
+          "value": "6",
+          "delta": "-4"
+        }
+      ],
+      "bars": [
+        40,
+        52,
+        46,
+        63,
+        71,
+        58,
+        66
+      ],
+      "rows": [
+        {
+          "name": "Ramadan menu teaser",
+          "owner": "Instagram",
+          "status": "Scheduled",
+          "tone": "good",
+          "value": "18:30"
+        },
+        {
+          "name": "Behind the counter",
+          "owner": "TikTok",
+          "status": "Draft",
+          "tone": "warn",
+          "value": "Tue 12:00"
+        },
+        {
+          "name": "Hiring — barista",
+          "owner": "LinkedIn",
+          "status": "Published",
+          "tone": "good",
+          "value": "Mon 09:00"
+        },
+        {
+          "name": "Reply to @nour",
+          "owner": "Instagram",
+          "status": "Needs you",
+          "tone": "bad",
+          "value": "Today"
+        }
+      ]
+    }
+  },
+  "kpis": {
+    "items": [
+      {
+        "value": "4",
+        "label": "Channels",
+        "delta": "one queue"
+      },
+      {
+        "value": "2",
+        "label": "Languages per post",
+        "delta": "Arabic and English"
+      },
+      {
+        "value": "6",
+        "label": "Comments to answer",
+        "delta": "today"
+      },
+      {
+        "value": "12 min",
+        "label": "To schedule a week",
+        "delta": "for one brand"
+      }
+    ]
+  },
+  "tabs": {
+    "eyebrow": "How it works",
+    "title": "Plan, write, answer",
+    "items": [
+      {
+        "label": "Calendar",
+        "title": "A week you can see",
+        "body": "Every channel on one grid, drag to move a post, and a warning when two posts land in the same hour.",
+        "bullets": [
+          "Drag to reschedule",
+          "Best-time suggestions",
+          "Approval before publishing"
+        ]
+      },
+      {
+        "label": "Composer",
+        "title": "Arabic and English side by side",
+        "body": "Write the Arabic first, then the English, in two panes with separate character counts and previews.",
+        "bullets": [
+          "RTL preview per channel",
+          "Hashtag sets",
+          "First comment scheduled"
+        ]
+      },
+      {
+        "label": "Inbox",
+        "title": "The comments that need a person",
+        "body": "Orbit sorts comments into questions, praise, complaints and spam, and puts the questions at the top.",
+        "bullets": [
+          "Sentiment sorting",
+          "Reply from the dashboard",
+          "Escalate to a manager"
+        ]
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "For small teams",
+    "title": "Built for one person doing four jobs",
+    "intro": "No enterprise approval chains. Four things that save an hour a week.",
+    "items": [
+      {
+        "title": "Bilingual by default",
+        "body": "Every post has two versions from the start, so Arabic is not a translation done at 11pm."
+      },
+      {
+        "title": "Approval in one tap",
+        "body": "Send a link, get a yes or a comment. No account needed for the approver."
+      },
+      {
+        "title": "Comments, not vanity metrics",
+        "body": "The dashboard leads with what needs an answer, not with follower count."
+      },
+      {
+        "title": "Arabic hashtags",
+        "body": "Hashtag sets per language and per channel, stored and reusable."
+      }
+    ]
+  },
+  "story": {
+    "eyebrow": "Why we built it",
+    "title": "We were posting Arabic from a spreadsheet",
+    "body": "A four-person team, four channels, and a spreadsheet of captions in two languages. Orbit started as that spreadsheet with a calendar view, and grew an inbox because the comments were the part nobody had time for.",
+    "bullets": [
+      "Built for a coffee brand",
+      "Four channels on day one",
+      "Bilingual from the first version"
+    ],
+    "photoAlt": "A social media manager working at a desk with two screens",
+    "caption": "Planning a week, Zamalek"
+  },
+  "integrations": {
+    "title": "Channels and the tools around them",
+    "items": [
+      "Instagram",
+      "TikTok",
+      "LinkedIn",
+      "X",
+      "Facebook",
+      "Canva",
+      "Drive",
+      "Slack"
+    ]
+  },
+  "proof": {
+    "quote": "The approval link is the thing. The owner taps yes on his phone and the post goes out; before that we waited two days.",
+    "attribution": "Yasmin Hosny",
+    "role": "Marketing lead, coffee brand"
+  },
+  "plans": {
+    "eyebrow": "Pricing",
+    "title": "Per brand, not per post",
+    "intro": "Unlimited posts and unlimited approvers on every plan.",
+    "badge": "14 days free",
+    "items": [
+      {
+        "name": "Solo",
+        "price": "$0",
+        "period": "/ month",
+        "blurb": "One brand, 3 channels",
+        "features": [
+          "1 brand",
+          "3 channels",
+          "Calendar",
+          "Bilingual composer"
+        ],
+        "cta": "Start free",
+        "featured": false
+      },
+      {
+        "name": "Studio",
+        "price": "$29",
+        "period": "/ month",
+        "blurb": "Most small teams",
+        "features": [
+          "3 brands",
+          "All 4 channels",
+          "Approval links",
+          "Inbox with sorting",
+          "Arabic hashtags"
+        ],
+        "cta": "Start a trial",
+        "featured": true
+      },
+      {
+        "name": "Agency",
+        "price": "$79",
+        "period": "/ month",
+        "blurb": "10 brands",
+        "features": [
+          "10 brands",
+          "Client approval links",
+          "White-label reports",
+          "Priority support"
+        ],
+        "cta": "Talk to us",
+        "featured": false
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Asked before the trial",
+    "items": [
+      {
+        "q": "Does it publish automatically?",
+        "a": "Yes, on all four channels, once a post is approved. Drafts never publish themselves."
+      },
+      {
+        "q": "Can the client approve without an account?",
+        "a": "Yes. A signed link opens the post, and one tap approves or comments."
+      },
+      {
+        "q": "How does Arabic work?",
+        "a": "A separate pane with a right-to-left preview per channel, and Arabic hashtag sets stored separately."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Next",
+    "title": "Schedule one week in Orbit",
+    "body": "Bring a week of posts and see how long it takes. If it is slower than your spreadsheet, tell us why and we will fix it.",
+    "bullets": [
+      "Free plan, no card",
+      "Import from CSV",
+      "Cancel any time"
+    ],
+    "note": "We read every reply to the welcome email."
+  },
+  "form": {
+    "name": "Name",
+    "email": "Email",
+    "message": "Brand and channels",
+    "namePlaceholder": "Karim Mohamady",
+    "emailPlaceholder": "you@brand.com",
+    "messagePlaceholder": "Coffee brand, Instagram and TikTok",
+    "submit": "Start free",
+    "success": "Account ready. Check your email for the link.",
+    "error": "Check the name and email, then try again."
+  },
+  "footer": {
+    "blurb": "Orbit schedules posts for four channels from one calendar, in Arabic and English, and puts the comments that need an answer first.",
+    "columns": [
+      {
+        "title": "Product",
+        "links": [
+          "Calendar",
+          "Composer",
+          "Inbox",
+          "Integrations"
+        ]
+      },
+      {
+        "title": "Company",
+        "links": [
+          "About",
+          "Changelog",
+          "Privacy",
+          "Status"
+        ]
+      },
+      {
+        "title": "Contact",
+        "links": [
+          "Support",
+          "Try Orbit",
+          "Instagram"
+        ]
+      }
+    ],
+    "copyright": "© 2026 Orbit, Cairo",
+    "top": "Back to top",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookieText": "Two values in your browser: the language you picked and this notice. No tracking, no adverts.",
+    "cookieAccept": "Accept",
+    "cookieDecline": "Decline",
+    "legalClose": "Close",
+    "privacyBody": "This page keeps the language you chose and whether you dismissed this notice in localStorage. Nothing is sent to a server.\n\nNo analytics or advertising scripts run here. The form on this page is a demonstration: it validates what you type and then discards it on reload.\n\nPhotography is licensed under the Unsplash licence and stored with the site.",
+    "termsBody": "This site is a design demonstration. Nothing here sells anything, takes payment or ships a product, and prices, specifications, staff and stock are illustrative.\n\nThe design and copy are a portfolio sample; commercial reuse should be agreed with the repository owner."
+  },
+  "meta": {
+    "title": "ORBIT — Four channels, one queue, no surprises.",
+    "description": "Orbit schedules posts for Instagram, TikTok, LinkedIn and X from one calendar, drafts the Arabic and English versions together, and shows the comment that needs an answer today."
+  }
+}
